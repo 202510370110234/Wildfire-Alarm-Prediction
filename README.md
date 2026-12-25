@@ -27,12 +27,11 @@ Sistem ini mengklasifikasikan risiko kebakaran hutan menjadi dua kategori:
 
 ### 2. Visualisasi Loss Curve & Confusion Matrix
 
-![Evaluasi Model](evaluasi_model.png)
-<img width="819" height="206" alt="Cuplikan layar 2026-12-26 023136" src="https://github.com/user-attachments/assets/f02cec9f-3b76-4d21-968b-9534a44cc232" />
+![Evaluasi Model](<img width="819" height="206" alt="Cuplikan layar 2026-12-26 023136" src="https://github.com/user-attachments/assets/f02cec9f-3b76-4d21-968b-9534a44cc232" />)
 
 ### 3. Analisis Hasil
 - **Loss Curve ANN (Balanced):** Model dilatih selama 15 *epoch* (0–14). *Training loss* turun konsisten dari ~0,76 hingga ~0,64, sedangkan *validation loss* stabil di rentang ~0,63–0,65 dan semakin rapat dengan *training loss* di akhir pelatihan.
-- **Confusion Matrix (Balanced):**
+- **Confusion Matrix :**
   - **ANN:** *True Negative* **2.954**, *False Positive* **2.169**, *False Negative* **255**, *True Positive* **622**.
   - **XGBoost:** *True Negative* **3.731**, *False Positive* **1.392**, *False Negative* **295**, *True Positive* **582**.
 - **Rekomendasi Model:** Pada kasus peringatan dini kebakaran hutan, model **XGBoost** lebih direkomendasikan karena mampu menjaga keseimbangan deteksi dengan nilai **Recall** dan **F1-Score** yang tinggi, sehingga meminimalkan risiko kebakaran besar yang terlewat (*False Negative*).

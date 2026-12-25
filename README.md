@@ -3,9 +3,9 @@
 Sistem Peringatan Dini Potensi Kebakaran Hutan (*Wildfire Alarm Prediction*) berbasis *Machine Learning* yang membandingkan performa **Artificial Neural Network (ANN)** dan **XGBoost**. Proyek ini dibuat untuk memenuhi Ujian Akhir Praktikum (UAP) Pembelajaran Mesin bertema *Environment*.
 
 ## 👤 Identitas Pembuat
-- **Nama:** [Isi Nama Lengkap Kamu]
+- **Nama:** Muaz Izzuddin Syarif Hikmatiyar
 - **NIM:** 202510370110234
-- **Kelas / Mata Kuliah:** [K] — Pembelajaran Mesin
+- **Mata Kuliah / Kelas:** Pembelajaran Mesin — K
 
 ## 🌐 Tautan Demo Langsung
 - **Streamlit App:** https://wildfire-alarm-prediction-7ze8oubstf9lzookfekcvn.streamlit.app/

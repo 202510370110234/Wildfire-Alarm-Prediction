@@ -1,2 +1,56 @@
-# Wildfire Alarm Prediction
-Wildfire Alarm Prediction: Analisis Performa ANN dan XGBoost dalam Mendeteksi Potensi Kebakaran Hutan
+# 🔥 Wildfire Alarm Prediction
+
+Sistem Peringatan Dini Potensi Kebakaran Hutan (*Wildfire Alarm Prediction*) berbasis *Machine Learning* yang membandingkan performa **Artificial Neural Network (ANN)** dan **XGBoost**. Proyek ini dibuat untuk memenuhi Ujian Akhir Praktikum (UAP) Pembelajaran Mesin bertema *Environment*.
+
+## 👤 Identitas Pembuat
+- **Nama:** [Isi Nama Lengkap Kamu]
+- **NIM:** 202510370110234
+- **Kelas / Mata Kuliah:** [Isi Kelas Kamu] — Pembelajaran Mesin
+
+## 🌐 Tautan Demo Langsung
+- **Streamlit App:** [Tempel Link Streamlit Cloud Kamu Di Sini]
+
+---
+
+## 📊 Perbandingan & Evaluasi Model
+
+Sistem ini mengklasifikasikan risiko kebakaran hutan menjadi dua kategori:
+- **Kelas A–B (0):** Alarm Normal (Risiko Kebakaran Kecil / Terkendali)
+- **Kelas C–G (1):** Alarm Bahaya (Potensi Kebakaran Besar)
+
+### 1. Ringkasan Metrik Evaluasi
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+| :--- | :---: | :---: | :---: | :---: |
+| **ANN (Feedforward NN)** | 76.73% | 25.29% | 29.82% | 27.37% |
+| **XGBoost** | 71.58% | 29.14% | **65.19%** | **40.28%** |
+
+### 2. Visualisasi Loss Curve & Confusion Matrix
+
+![Evaluasi Model](evaluasi_model.png)
+
+![Evaluasi Model Balanced](evaluasi_model_balanced.png)
+
+### 3. Analisis Hasil
+- **Loss Curve ANN (Balanced):** Model dilatih selama 15 *epoch* (0–14). *Training loss* turun konsisten dari ~0,76 hingga ~0,64, sedangkan *validation loss* stabil di rentang ~0,63–0,65 dan semakin rapat dengan *training loss* di akhir pelatihan.
+- **Confusion Matrix (Balanced):**
+  - **ANN:** *True Negative* **2.954**, *False Positive* **2.169**, *False Negative* **255**, *True Positive* **622**.
+  - **XGBoost:** *True Negative* **3.731**, *False Positive* **1.392**, *False Negative* **295**, *True Positive* **582**.
+- **Rekomendasi Model:** Pada kasus peringatan dini kebakaran hutan, model **XGBoost** lebih direkomendasikan karena mampu menjaga keseimbangan deteksi dengan nilai **Recall** dan **F1-Score** yang tinggi, sehingga meminimalkan risiko kebakaran besar yang terlewat (*False Negative*).
+
+---
+
+## 📁 Struktur Proyek
+
+```text
+Wildfire-Alarm-Prediction/
+├── .gitignore
+├── app.py                        # Aplikasi web Streamlit
+├── requirements.txt              # Daftar library Python yang dibutuhkan
+├── README.md                     # Dokumentasi proyek
+├── ann_wildfire_model.h5         # Model ANN terlatih
+├── xgb_wildfire_model.pkl        # Model XGBoost terlatih
+├── scaler.pkl                    # Scaler untuk normalisasi input ANN
+├── encoders.pkl                  # Label encoder untuk fitur kategorikal
+├── evaluasi_model.png            # Visualisasi evaluasi model awal
+└── evaluasi_model_balanced.png   # Visualisasi evaluasi model balanced

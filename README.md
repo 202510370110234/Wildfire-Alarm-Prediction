@@ -28,8 +28,7 @@ Sistem ini mengklasifikasikan risiko kebakaran hutan menjadi dua kategori:
 ### 2. Visualisasi Loss Curve & Confusion Matrix
 
 ![Evaluasi Model](evaluasi_model.png)
-
-![Evaluasi Model Balanced](evaluasi_model_balanced.png)
+<img width="819" height="206" alt="Cuplikan layar 2026-12-26 023136" src="https://github.com/user-attachments/assets/f02cec9f-3b76-4d21-968b-9534a44cc232" />
 
 ### 3. Analisis Hasil
 - **Loss Curve ANN (Balanced):** Model dilatih selama 15 *epoch* (0–14). *Training loss* turun konsisten dari ~0,76 hingga ~0,64, sedangkan *validation loss* stabil di rentang ~0,63–0,65 dan semakin rapat dengan *training loss* di akhir pelatihan.

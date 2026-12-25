@@ -1,2 +1,2 @@
-# RasaNusa-AI
-RasaNusa AI: Indonesian Traditional Food Classification Using Custom CNN and ResNet50 for Cultural Heritage Recognition
+# Wildfire Alarm Prediction
+Wildfire Alarm Prediction: Analisis Performa ANN dan XGBoost dalam Mendeteksi Potensi Kebakaran Hutan

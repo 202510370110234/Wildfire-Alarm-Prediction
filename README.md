@@ -5,10 +5,10 @@ Sistem Peringatan Dini Potensi Kebakaran Hutan (*Wildfire Alarm Prediction*) ber
 ## 👤 Identitas Pembuat
 - **Nama:** [Isi Nama Lengkap Kamu]
 - **NIM:** 202510370110234
-- **Kelas / Mata Kuliah:** [Isi Kelas Kamu] — Pembelajaran Mesin
+- **Kelas / Mata Kuliah:** [K] — Pembelajaran Mesin
 
 ## 🌐 Tautan Demo Langsung
-- **Streamlit App:** [Tempel Link Streamlit Cloud Kamu Di Sini]
+- **Streamlit App:** https://wildfire-alarm-prediction-7ze8oubstf9lzookfekcvn.streamlit.app/
 
 ---
 

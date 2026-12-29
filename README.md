@@ -51,3 +51,32 @@ Wildfire-Alarm-Prediction/
 ├── scaler.pkl                    # Scaler untuk normalisasi input ANN
 ├── encoders.pkl                  # Label encoder untuk fitur kategorikal 
 └── evaluasi_model.png            # Visualisasi evaluasi model  
+
+🚀 Cara Menjalankan Secara Lokal
+Pastikan di komputer sudah terinstal Python (disarankan versi 3.9–3.11) dan Git.
+
+1. Clone repositori dari GitHub:
+git clone [https://github.com/202510370110234/Wildfire-Alarm-Prediction.git](https://github.com/202510370110234/Wildfire-Alarm-Prediction.git)
+cd Wildfire-Alarm-Prediction
+
+2. (Opsional tapi disarankan) Buat dan aktifkan virtual environment:
+  - Windows (PowerShell):
+  python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+  - Windows (CMD):
+  python -m venv venv
+venv\Scripts\activate.bat
+
+3. Install semua dependensi:
+pip install -r requirements.txt
+
+4. Jalankan aplikasi web Streamlit:
+streamlit run app.py
+
+5. Buka di browser:
+Jika browser tidak terbuka otomatis, akses alamat lokal yang muncul di terminal (biasanya http://localhost:8501).
+
+6. Menghentikan program:
+Tekan Ctrl + C di terminal.
+

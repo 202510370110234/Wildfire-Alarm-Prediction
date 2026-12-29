@@ -49,6 +49,5 @@ Wildfire-Alarm-Prediction/
 ├── ann_wildfire_model.h5         # Model ANN terlatih
 ├── xgb_wildfire_model.pkl        # Model XGBoost terlatih
 ├── scaler.pkl                    # Scaler untuk normalisasi input ANN
-├── encoders.pkl                  # Label encoder untuk fitur kategorikal
-├── evaluasi_model.png            # Visualisasi evaluasi model awal
-└── evaluasi_model_balanced.png   # Visualisasi evaluasi model balanced
+├── encoders.pkl                  # Label encoder untuk fitur kategorikal 
+└── evaluasi_model.png            # Visualisasi evaluasi model  
